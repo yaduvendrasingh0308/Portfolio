@@ -1,0 +1,114 @@
+<!DOC<!DOCTYPE html>
+<html>
+<head>
+    <title>Yaduvendra Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f0f0f0;
+            animation: fadeIn 1.5s;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        header {
+            background: linear-gradient(to right, darkgreen, black);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            animation: slideDown 1s;
+        }
+
+        @keyframes slideDown {
+            from {transform: translateY(-50px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-top: 10px;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        section {
+            background: white;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px gray;
+            animation: fadeUp 1s;
+        }
+
+        @keyframes fadeUp {
+            from {transform: translateY(30px); opacity: 0;}
+            to {transform: translateY(0); opacity: 1;}
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: darkgreen;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: black;
+            transform: scale(1.1);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Yaduvendra Singh</h1>
+    <p>B.Tech CSD Student</p>
+
+    <img src="https://i.ibb.co/d0M4jhCN/IMG-20251204-003435.jpg" alt="Profile Photo">
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a passionate and motivated Computer Science student currently in 3rd year. I love learning new technologies and problem solving .</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <p>✔ C Programming <br> ✔ C++ <br> ✔ MS Word <br> ✔ Problem Solving</p>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <p>✔ Calculator using C++ <br> ✔ Portfolio Website</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: singhyaduvendra0308@gmail.com <br> Phone: 8251013736</p>
+
+    <a href="mailto:singhyaduvendra0308@gmail.com" class="btn">Email Me</a>
+</section>
+
+</body>
+  </html>
